@@ -15,7 +15,7 @@ export function Footer() {
             <Logo className="h-7 w-7" /> ShambaSmart
           </Link>
           <p className="mt-3 max-w-sm text-sm text-leaf-900/60">
-            Data-driven crop and harvest planning for Kenyan farmers, agronomists and extension officers.
+            Evidence-based crop and harvest planning for Kenya's farmers, agronomists, and extension officers.
           </p>
         </div>
         {COLUMNS.map((c) => (
