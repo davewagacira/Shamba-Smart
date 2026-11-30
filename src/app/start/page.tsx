@@ -39,7 +39,7 @@ export default function StartPage() {
     <div className="mx-auto w-full max-w-4xl px-5 py-12">
       <div className="text-center">
         <p className="text-sm font-medium uppercase tracking-wider text-leaf-600">Get started</p>
-        <h1 className="mt-2 text-3xl font-semibold tracking-tight text-leaf-900 sm:text-4xl">What would you like to do?</h1>
+        <h1 className="mt-2 text-3xl font-semibold tracking-tight text-leaf-900 sm:text-4xl">What do you want to do next?</h1>
         <p className="mx-auto mt-3 max-w-xl text-leaf-900/70">Choose where to begin. You can switch between the two at any time.</p>
       </div>
 
