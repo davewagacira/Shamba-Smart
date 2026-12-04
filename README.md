@@ -7,6 +7,10 @@ Machine learning for Kenyan smallholder farmers (SWE2020C Assignment 4, Group 1)
 
 The models are trained in `ml/ShambaSmart - Model Development.ipynb` using the datasets in `ml/data/`, exported to ONNX, and served by Next.js route handlers with `onnxruntime-node`.
 
+## Prerequisites
+
+Install Node.js (LTS), which includes npm, before following the setup steps.
+
 ## Run locally
 
 ```bash
